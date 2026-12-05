@@ -1,331 +1,47 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="#211d1d" name="theme-color"/><title>Frequently Asked Questions | Mavinstech Solution</title><meta content="Find quick answers about our services, quotations, artwork, production and how to get started with Mavinstech Solution." name="description"/><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&amp;family=Playfair+Display:wght@700;800&amp;display=swap" rel="stylesheet"/><style>
-:root{--ink:#211d1d;
-       --ink2:#302a28;--orange:#ff572f;--orange2:#e94725;
-       --green:#249b49;--cream:#f8f6f2;--muted:#77747a;
-       --line:#eee9e3;--white:#fff;
-       --shadow:0 14px 35px rgba(33,29,29,.09);--radius:14px}
-
-        *{box-sizing:border-box}
-        html{scroll-behavior:smooth;
-        scroll-padding-top:100px}
-        body{margin:0;color:#292526;
-       background:#fff;font:14px/1.55 "DM Sans",
-       Arial,sans-serif}a{color:inherit;
-        text-decoration:none}button,
-        input{font:inherit}button{cursor:pointer}
-        .container{width:min(1280px,calc(100% - 36px));margin:auto}
-
-.topbar{background:var(--ink);color:#ddd6d1;font-size:11px}
-.topbar-inner{min-height:39px;display:flex;justify-content:space-between;
-align-items:center;gap:15px}
-.topbar strong{font-size:10px;letter-spacing:.8px;
-color:#fff}.topbar strong i{display:inline-block;width:7px;
-
-height:
-     7px;border-radius:50%;background:#38b65c;margin-right:8px}
-    .top-meta{display:flex;align-items:center;gap:17px}
-    .top-meta a{color:#eee}.top-meta .wa-mini
-           {background:#174b2a;color:#a5efb5;
-             padding:6px 12px;border-radius:20px}
-.header{background:#fff;position:relative;z-index:100}
-.header-main{min-height:86px;display:flex;align-items:center;gap:26px}
-.brand{display:flex;flex-direction:column;min-width:190px}
-.brand-name{font-weight:900;letter-spacing:-1.5px;font-size:25px;line-height:1;color:var(--ink)}
-.brand-name span{color:var(--orange)}
-.brand small{font-size:8px;letter-spacing:1.65px;font-weight:900;color:#777;margin:6px 0 0 5px}
-.search
-       {height:47px;display:flex;align-items:center;
-        gap:10px;background:#f3f0ec;border-radius:30px;
-        padding:4px 5px 4px 17px;flex:1;max-width:680px}
-
-.search
-     .glass{font-size:22px;color:#888}
-     .search input{border:0;outline:0;
-      background:transparent;min-width:0;flex:1;font-size:12px}
-      .search button{border:0;border-radius:25px;
-       background:var(--ink);color:#fff;padding:12px 23px;
-       font-size:11px;font-weight:900}.head-contact{display:flex;
-       flex-direction:column;white-space:nowrap}
-
-.head-contact small
-         {font-size:9px;color:#999;font-weight:800}
-         .head-contact b{font-size:14px}
-         .quote-trigger{border:1px solid #dcebdd;
-          border-radius:28px;padding:8px 14px;display:flex;
-          gap:9px;align-items:center;color:var(--green);font-size:11px;
-          font-weight:900;white-space:nowrap;background:white}
-
-.quote-trigger 
-       .count{background:var(--green);color:#fff;
-        border-radius:50%;width:25px;height:25px;
-        display:grid;place-items:center}
-.menu-toggle 
-             {display:none;border:0;background:var(--ink);
-             color:white;border-radius:8px;padding:9px 12px;font-size:20px}
-
-.nav
-    {border-top:1px solid var(--line);
-    border-bottom:1px solid var(--line);background:#fff;
-    position:sticky;top:0;z-index:90}.nav-inner
-    {display:flex;align-items:stretch;justify-content:center;min-height:49px}
-
-.nav-item
-        {position:relative;display:flex;align-items:stretch}
-.nav-link
-      {display:flex;align-items:center;
-      gap:8px;padding:0 13px;font-size:10px;
-      font-weight:900;white-space:nowrap;
-      border-bottom:2px solid transparent}
-      
-.nav-link .nav-icon
-           {width:25px;height:25px;border-radius:7px;
-           background:#f4f1ee;color:var(--orange);
-           display:grid;place-items:center;
-           font-size:14px}
-           
-.nav-link.active,.nav-link:hover
-           {color:var(--orange);border-color:var(--orange)}
-           .chev{font-size:12px;color:#aaa}
-.dropdown
-          {display:none;position:absolute;top:100%;left:0;
-          width:260px;background:#fff;border:1px solid var(--line);
-          border-top:2px solid var(--orange);box-shadow:var(--shadow);
-          padding:8px 0;border-radius:0 0 10px 10px}
-          
-.nav-item:hover .dropdown,.nav-item:focus-within .dropdown{display:block}
-.dropdown a
-         {display:flex;justify-content:space-between;gap:10px;
-         padding:9px 16px;font-size:11px;font-weight:700;color:#504b4b}
-.dropdown a:hover
-                {background:#fff5f0;color:var(--orange)}
-
-.dropdown .all-link {border-top:1px solid var(--line);margin-top:5px;padding-top:13px;font-weight:900}
-.layout
-       {display:grid;grid-template-columns:215px minmax(0,1fr) 190px;gap:17px;
-        align-items:start;margin-top:18px}.sidebar{border:1px solid var(--line);
-        box-shadow:0 6px 22px rgba(33,29,29,.045);
-        position:relative;z-index:30;background:white}
-
-.sidebar-title
-            {background:var(--ink);color:#fff;
-             padding:12px 15px;font-size:11px;
-             font-weight:900;letter-spacing:.3px}
-             
-.sidebar-title span
-                 {color:var(--orange);font-size:16px;margin-right:8px}
-
-.side-item{position:relative}
-
-.side-link
-         {display:flex;align-items:center;gap:10px;min-height:59px;
-         padding:8px 12px;border-bottom:1px solid #f1eeea;font-size:11px;
-         font-weight:800}
-.side-link:hover,.side-item:focus-within>.side-link{background:#fbf7f3;color:var(--orange)}
-
-.side-ico
-       {width:34px;height:34px;display:grid;place-items:center;
-       border-radius:10px;background:#282322;color:#fff;
-       font-size:16px;flex:none}
-       
-.side-ico.green{color:#68d184}
-.side-arrow{margin-left:auto;color:#aaa;font-size:18px}
-
-.side-sub{display:none;position:absolute;
-    left:100%;top:0;width:255px;background:#fff;
-    border:1px solid var(--line);box-shadow:var(--shadow);z-index:40;padding:7px 0}
-
-.side-item:hover .side-sub,.side-item:focus-within 
-.side-sub{display:block}
-.side-sub a{display:block;padding:8px 15px;font-size:10px;font-weight:700}
-.side-sub a:hover{background:#fff5f0;color:var(--orange)}
-.main-col{min-width:0}
-.hero{min-height:322px;border-radius:13px;
-     overflow:hidden;position:relative;color:#fff;
-     background:linear-gradient(90deg,rgba(25,21,20,.95),
-     rgba(25,21,20,.77) 55%,rgba(25,21,20,.18))
-     url("https://images.unsplash.com/photo-150PrintShop?auto=format&fit=crop&w=1500&q=85")
-     center/cover,#332c29}
-.hero:before
-           {content:"";position:absolute;inset:0;
-           background:linear-gradient(115deg,#282220 0%,#332b28 57%,#6b4a3e 100%);
-           z-index:0;mix-blend-mode:multiply}
-.hero:after{content:"M";position:absolute;
-            right:3%;bottom:-125px;font-size:440px;font-weight:900;
-            line-height:1;color:#ffffff0b}
-            
-.hero-content
-             {position:relative;z-index:2;
-             padding:38px 36px;max-width:690px}
-.eyebrow{font-size:9px;letter-spacing:1.35px;font-weight:900;
-              color:#ffad98}.eyebrow:before
-              {content:"";display:inline-block;width:7px;
-              height:7px;background:#31ad4d;border-radius:50%;
-              margin-right:8px}.eyebrow.dark{color:var(--orange)}
- .hero h1{font:800 clamp(30px,3.2vw,43px)/1.12 "Playfair Display",Georgia,serif;
-         letter-spacing:-.6px;margin:16px 0 12px}
-.hero h1 em{color:#ff7656;font-style:normal}
-.hero p{max-width:510px;color:#e4ddda;font-size:12px;line-height:1.8;margin:0}
-.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}
-.btn{display:inline-flex;align-items:center;justify-content:center;
-     gap:12px;padding:12px 17px;border-radius:7px;font-size:10px;
-     font-weight:900;transition:.2s}
-.btn-primary{background:var(--orange);color:white}
-.btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}
-.btn-outline{border:1px solid #ffffff88;color:white;background:#ffffff0b}
-.hero-foot{display:flex;gap:23px;margin-top:27px;flex-wrap:wrap}
-.hero-foot div{display:flex;flex-direction:column}
-.hero-foot b{font-size:10px;letter-spacing:.8px}
-.hero-foot small{font-size:9px;color:#c9c0bc}
-.hero-stamp{position:absolute;right:22px;
-    bottom:20px;z-index:2;border:1px solid #ffffff55;background:#ffffff12;
-    backdrop-filter:blur(5px);padding:10px 13px;border-radius:8px;font-size:9px;
-    font-weight:900;letter-spacing:.8px}
-.section{padding:30px 0 0}
-.section-head{display:flex;justify-content:space-between;align-items:end;gap:15px;margin-bottom:15px}
-.section-head h2{font:800 22px/1.2 "Playfair Display",Georgia,serif;margin:5px 0 0}
-.section-head p{font-size:10px;color:#888;margin:6px 0 0}
-.text-link{font-size:10px;font-weight:900;color:var(--orange);white-space:nowrap}
-.departments{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.dept{border:1px solid var(--line);border-radius:10px;padding:13px;min-height:145px;transition:.2s;background:#fff}
-.dept:hover,.product:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
-.dept-icon{width:31px;height:31px;border-radius:8px;background:#fff0eb;color:var(--orange);display:grid;place-items:center;font-size:17px}
-.dept-icon.green{background:#eaf7ed;color:var(--green)}.dept h3{font-size:12px;margin:9px 0 5px}
-.dept p{font-size:9px;line-height:1.55;color:#858187;margin:0 0 8px}
-.dept b{font-size:9px;color:var(--orange)}
-.promo-col{display:flex;flex-direction:column;gap:13px}
-.promo{border-radius:12px;min-height:190px;padding:18px 16px;position:relative;
-       overflow:hidden;display:flex;flex-direction:column;align-items:flex-start}
-.promo:after{content:"";position:absolute;width:145px;height:145px;border:1px solid #ffffff2a;
-            border-radius:50%;right:-62px;top:40px;box-shadow:0 0 0 18px #ffffff09,0 0 0 37px #ffffff06}
-.promo.dark{background:linear-gradient(145deg,#392d29,#171515);color:white}
-.promo.light{background:linear-gradient(145deg,#f7f8f4,#e8eee7);color:#292526;border:1px solid #e7e9e2}
-.promo.orange{background:linear-gradient(145deg,#ff704e,#e84929);color:white}
-.promo-tag{font-size:8px;font-weight:900;letter-spacing:.7px;border:1px solid #ff9c8055;border-radius:4px;padding:5px 7px;color:#ffb39f}
-.promo.light .promo-tag{color:var(--green);border-color:#249b4940}
-.promo h3{font:800 19px/1.18 "Playfair Display",Georgia,serif;margin:13px 0 7px;position:relative;z-index:1}
-.promo p{font-size:9px;line-height:1.6;opacity:.75;margin:0 0 12px;max-width:155px;position:relative;z-index:1}
-.promo b{font-size:9px;margin-top:auto;position:relative;z-index:1}
-
-.feature-band{margin-top:18px;background:#fbf6f0;border:1px solid #f0e6dd;
-    border-radius:11px;padding:18px 20px;display:
-    flex;align-items:center;justify-content:space-between;gap:15px}
-.feature-band h2{font:800 19px "Playfair Display",Georgia,serif;margin:5px 0}
-.feature-band p{font-size:10px;color:#888;margin:0}
-.popular{padding:42px 0 0}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
-.product{border:1px solid var(--line);border-radius:11px;overflow:hidden;background:white;transition:.2s}
-.product-img{height:145px;background-size:cover;background-position:center;position:relative}
-.product-img:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#211d1d36,transparent 60%)}
-.product-img.cards{background-image:url("https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=700&q=80")}
-.product-img.banner{background-image:url("https://images.unsplash.com/photo-1503428593586-e225b39bd9a8?auto=format&fit=crop&w=700&q=80")}
-.product-img.shirt{background-image:url("https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=80")}
-.product-img.mug{background-image:url("https://images.unsplash.com/photo-1514228742587-6b1558f37b?auto=format&fit=crop&w=700&q=80")}
-.product-info{padding:13px}.product-info small{font-size:8px;color:var(--orange);font-weight:900;letter-spacing:.7px}
-.product-info h3{font-size:12px;margin:6px 0}.product-info p{font-size:9px;color:#858187;line-height:1.55;min-height:29px}
-.add-btn{border:0;background:#fff0ea;color:#ed542f;padding:8px 10px;border-radius:5px;font-size:9px;font-weight:900}
-.about{padding:45px 0;display:grid;grid-template-columns:1.05fr .95fr;gap:25px;align-items:center}
-.about h2{font:800 30px/1.15 "Playfair Display",Georgia,serif;margin:10px 0}
-.about p{font-size:11px;line-height:1.8;color:#777}
-.checklist{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:9px;margin:18px 0 22px}
-.checklist li{font-size:10px;font-weight:700}.checklist li:before{content:"✓";color:var(--green);font-weight:900;margin-right:7px}
-.about-visual{min-height:280px;border-radius:14px;background:linear-gradient(140deg,#292321,#171515);color:white;padding:28px;position:relative;overflow:hidden}
-.about-visual:after{content:"M";position:absolute;right:-8px;bottom:-90px;font-size:330px;font-weight:900;color:#ffffff0a}
-.about-visual h3{font:800 31px/1.1 "Playfair Display",Georgia,serif;max-width:340px;margin:18px 0}
-.about-visual h3 span{color:#ff7656}.about-visual p{color:#c8c0bc}
-.steps{display:flex;gap:22px;margin-top:35px;position:relative;z-index:1}
-.steps span{display:flex;flex-direction:column;font-size:10px}
-.steps b{font-size:20px;color:var(--orange)}
-.packages{background:var(--ink);color:#fff;padding:42px 0}.packages .section-head p{color:#bbb}
-.package-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.package{border:1px solid #ffffff25;border-radius:12px;padding:20px;background:#ffffff08}
-.package.featured{border-color:#ff704f;background:#ffffff12;transform:translateY(-5px)}
-.package small{color:#ff9c83;font-size:8px;font-weight:900;letter-spacing:1px}
-.package h3{font:800 19px "Playfair Display",Georgia,serif;margin:10px 0}
-.package h4{font-size:12px;color:#fff;margin:0 0 14px}
-.package ul{padding-left:17px;color:#c8c0bc;font-size:10px;line-height:2.1;margin-bottom:18px}
-.portfolio{padding:42px 0}
-.portfolio-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.portfolio-card{border:1px solid var(--line);border-radius:11px;overflow:hidden}
-.portfolio-img{height:150px;background-size:cover;background-position:center}
-.portfolio-img.office{background-image:url("https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=80")}
-.portfolio-img.school{background-image:url("https://images.unsplash.com/photo-1503676260728-1c00da094a0b?auto=format&fit=crop&w=800&q=80")}
-.portfolio-img.event{background-image:url("https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=80")}
-.portfolio-card div:last-child{padding:14px}
-.portfolio-card h3{font-size:12px;margin:0 0 5px}
-.portfolio-card p{font-size:9px;color:#858187;margin:0;line-height:1.6}
-.why{background:#f8f6f2;padding:40px 0}
-.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
-.why-card{background:white;border:1px solid var(--line);border-radius:10px;padding:17px}
-.why-card b{font-size:22px;color:var(--orange)}.why-card h3{font-size:12px;margin:8px 0 5px}
-.why-card p{font-size:9px;line-height:1.6;color:#858187;margin:0}
-.cta{padding:35px 0}.cta-inner{background:#fff1e9;border:1px solid #f6dfd3;
-    border-radius:13px;padding:24px 28px;display:flex;align-items:center;
-    justify-content:space-between;gap:18px}
-    .cta h2{font:800 23px "Playfair Display",Georgia,serif;margin:6px 0}
-    .cta p{font-size:10px;color:#777;margin:0}
-.footer{background:var(--ink);color:#d8d1cc;padding:40px 0 0}
-.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.35fr;gap:30px;padding-bottom:28px}
-.footer .brand-name{color:white}.footer .brand small{color:#b6ada8}
-.footer p{font-size:10px;line-height:1.9;color:#aaa19c}
-.footer h3{font-size:11px;color:#fff;margin:3px 0 13px}.footer-grid>div>a:not(.brand)
-     {display:block;font-size:10px;color:#b9b0ab;margin:9px 0}
-.footer a:hover{color:#ff8a6d}.copyright{border-top:1px solid #ffffff1b;padding:15px 0;
-              text-align:center;font-size:9px;color:#968d88}
-.copyright span{color:#ddd;margin-left:8px}
-.floating-wa{position:fixed;right:20px;bottom:18px;
-             z-index:120;background:#188b43;color:white;padding:12px 17px;
-             border-radius:30px;font-size:10px;font-weight:900;
-             box-shadow:0 7px 20px #0003}.toast{position:fixed;
-             left:50%;bottom:22px;transform:translate(-50%,20px);
-             opacity:0;pointer-events:none;background:var(--ink);
-             color:#fff;padding:11px 17px;border-radius:8px;
-             font-size:11px;z-index:300;transition:.25s}
-.toast.show{opacity:1;transform:translate(-50%,0)}
-.modal-backdrop{position:fixed;inset:0;background:#171313a8;
-                z-index:250;display:none;align-items:center;
-                justify-content:center;padding:18px}
-            
-.modal-backdrop.open{display:flex}
-.quote-modal{width:min(520px,100%);background:#fff;
-             border-radius:14px;padding:22px;box-shadow:var(--shadow)}
-.modal-head{display:flex;justify-content:space-between;align-items:center}
-.modal-head h2{font:800 22px "Playfair Display",Georgia,serif;margin:0}
-.close-modal{border:0;background:#f3f0ed;border-radius:50%;width:32px;height:32px;font-size:18px}
-.quote-items{padding:0;list-style:none;max-height:260px;overflow:auto}
-.quote-items li{display:flex;justify-content:space-between;
-               align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:11px}
-.remove-item{border:0;background:#fff0eb;color:#d64a2b;border-radius:5px;padding:5px 8px;font-size:9px}
-.empty{font-size:11px;color:#888;padding:20px 0}.modal-actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:15px}
-[hidden]{display:none!important}
-@media(max-width:1100px){.header-main{gap:15px}.head-contact{display:none}.layout{grid-template-columns:190px minmax(0,1fr) 175px;gap:12px}.nav-link{padding:0 9px;font-size:9px}.promo{padding:15px 12px}.promo h3{font-size:17px}}
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#211d1d">
+<title>News &amp; Updates | Mavinstech Solution</title>
+<meta name="description" content="Updates, ideas and practical tips from Mavinstech Solution in Kilifi, Kenya.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800;900&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#211d1d;--ink2:#302a28;--orange:#ff572f;--orange2:#e94725;--green:#249b49;--cream:#f8f6f2;--muted:#77747a;--line:#eee9e3;--white:#fff;--shadow:0 14px 35px rgba(33,29,29,.09);--radius:14px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:90px}body{margin:0;color:#292526;background:#fff;font:14px/1.55 "DM Sans",Arial,sans-serif}body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.container{width:min(1280px,calc(100% - 36px));margin:auto}
+.topbar{background:var(--ink);color:#ddd6d1;font-size:11px}.topbar-inner{min-height:38px;display:flex;justify-content:space-between;align-items:center;gap:15px}.topbar strong{font-size:10px;letter-spacing:.8px;color:#fff}.topbar strong i{display:inline-block;width:7px;height:7px;border-radius:50%;background:#38b65c;margin-right:8px}.top-meta{display:flex;align-items:center;gap:17px}.top-meta a{color:#eee}.top-meta .wa-mini{background:#174b2a;color:#a5efb5;padding:6px 12px;border-radius:20px}
+.header{background:#fff;position:relative;z-index:120}.header-main{min-height:82px;display:flex;align-items:center;gap:22px}.brand{display:flex;flex-direction:column;min-width:190px}.brand-name{font-weight:900;letter-spacing:-1.5px;font-size:25px;line-height:1;color:var(--ink)}.brand-name span{color:var(--orange)}.brand small{font-size:8px;letter-spacing:1.65px;font-weight:900;color:#777;margin:6px 0 0 5px}
+.search{height:45px;display:flex;align-items:center;gap:10px;background:#f3f0ec;border-radius:30px;padding:4px 5px 4px 17px;flex:1;max-width:680px}.search .glass{font-size:22px;color:#888}.search input{border:0;outline:0;background:transparent;min-width:0;flex:1;font-size:12px}.search button{border:0;border-radius:25px;background:var(--ink);color:#fff;padding:11px 22px;font-size:11px;font-weight:900}.head-contact{display:flex;flex-direction:column;white-space:nowrap}.head-contact small{font-size:9px;color:#999;font-weight:800}.head-contact b{font-size:14px}.menu-toggle{display:none;border:0;background:var(--ink);color:white;border-radius:9px;width:44px;height:44px;font-size:22px;align-items:center;justify-content:center}
+.nav{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:#fff;position:sticky;top:0;z-index:110}.nav-inner{display:flex;align-items:stretch;justify-content:center;min-height:49px}.nav-item{position:relative;display:flex;align-items:stretch}.nav-link{display:flex;align-items:center;gap:7px;padding:0 12px;font-size:10px;font-weight:900;white-space:nowrap;border-bottom:2px solid transparent}.nav-link .nav-icon{width:24px;height:24px;border-radius:7px;background:#f4f1ee;color:var(--orange);display:grid;place-items:center;font-size:14px}.nav-link.active,.nav-link:hover,.nav-link:focus-visible{color:var(--orange);border-color:var(--orange)}.chev{font-size:12px;color:#aaa;transition:transform .2s}.nav-item.open .chev{transform:rotate(180deg)}.dropdown{display:none;position:absolute;top:100%;left:0;width:255px;background:#fff;border:1px solid var(--line);border-top:2px solid var(--orange);box-shadow:var(--shadow);padding:8px 0;border-radius:0 0 10px 10px}.nav-item:hover>.dropdown,.nav-item:focus-within>.dropdown{display:block}.dropdown a{display:flex;justify-content:space-between;gap:10px;padding:9px 16px;font-size:11px;font-weight:700;color:#504b4b}.dropdown a:hover{background:#fff5f0;color:var(--orange)}.dropdown .all-link{border-top:1px solid var(--line);margin-top:5px;padding-top:13px;font-weight:900}
+.page-wrap{padding:28px 0 10px}.page-hero{border-radius:14px;padding:42px;background:linear-gradient(115deg,rgba(35,29,27,.97),rgba(74,52,45,.93)),url("https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=1600&q=85") center/cover;color:#fff;position:relative;overflow:hidden}.page-hero:after{content:"M";position:absolute;right:22px;bottom:-100px;font-size:300px;font-weight:900;color:#ffffff0b}.page-hero>*{position:relative;z-index:1}.crumb{font-size:10px;color:#ffad98;font-weight:900;letter-spacing:1px}.page-hero h1{font:800 clamp(30px,4vw,46px)/1.12 "Playfair Display",Georgia,serif;margin:14px 0}.page-hero h1 em{color:#ff7656;font-style:normal}.page-hero p{max-width:690px;color:#e4ddda;font-size:12px;line-height:1.9}.hero-buttons{display:flex;gap:10px;flex-wrap:wrap;margin-top:21px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:12px 17px;border-radius:7px;font-size:10px;font-weight:900;transition:.2s;border:0}.btn-primary{background:var(--orange);color:white}.btn-primary:hover{background:var(--orange2);transform:translateY(-2px)}.btn-outline{border:1px solid #ffffff88;color:white;background:#ffffff0b}.eyebrow{font-size:9px;letter-spacing:1.35px;font-weight:900;color:#ffad98}.eyebrow.dark{color:var(--orange)}
+.page-intro{padding:30px 0 12px}.page-intro h2{font:800 25px "Playfair Display",Georgia,serif;margin:6px 0}.page-intro p{font-size:11px;color:#777;max-width:760px;line-height:1.9}.news-tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:10px 0 18px}.filter-pills{display:flex;gap:7px;flex-wrap:wrap}.filter-pills button{border:1px solid var(--line);background:#fff;color:#625c59;padding:8px 12px;border-radius:30px;font-size:10px;font-weight:800}.filter-pills button.active,.filter-pills button:hover{background:var(--ink);color:#fff;border-color:var(--ink)}.news-search{border:1px solid var(--line);border-radius:30px;padding:10px 15px;min-width:min(270px,100%);outline:none;font-size:11px}.news-search:focus{border-color:var(--orange);box-shadow:0 0 0 3px #ff572f18}
+.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:4px 0 25px}.service-card{border:1px solid var(--line);border-radius:12px;padding:0;background:#fff;transition:.22s;display:flex;flex-direction:column;min-height:245px;overflow:hidden}.service-card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#f4c8ba}.article-image{width:100%;height:178px;display:block;object-fit:cover;background:#f3eee9;transition:transform .35s}.service-card:hover .article-image{transform:scale(1.035)}.article-content{padding:17px 19px 19px;display:flex;flex-direction:column;flex:1}.card-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.dept-icon{width:38px;height:38px;border-radius:10px;background:#fff0eb;color:var(--orange);display:grid;place-items:center;font-size:18px}.card-category{font-size:8px;font-weight:900;letter-spacing:.8px;color:var(--green);background:#eaf7ed;padding:6px 8px;border-radius:20px}.service-card h3{font-size:14px;margin:14px 0 7px}.service-card p{font-size:10px;color:#858187;line-height:1.8;margin:0 0 16px;flex:1}.service-card .btn{align-self:flex-start}.read-time{font-size:9px;color:#999;margin-top:12px}
+.empty-state{display:none;text-align:center;padding:35px 15px;border:1px dashed #ddd;border-radius:12px;color:#777;font-size:12px}.info-panel{background:#f8f6f2;border:1px solid var(--line);padding:23px;border-radius:12px;margin:16px 0 28px}.info-panel h2{font:800 21px "Playfair Display",Georgia,serif;margin:0 0 8px}.info-panel p{font-size:11px;color:#777;line-height:1.8}.cta{padding:35px 0}.cta-inner{background:#fff1e9;border:1px solid #f6dfd3;border-radius:13px;padding:24px 28px;display:flex;align-items:center;justify-content:space-between;gap:18px}.cta h2{font:800 23px "Playfair Display",Georgia,serif;margin:6px 0}.cta p{font-size:10px;color:#777;margin:0}
+.footer{background:var(--ink);color:#d8d1cc;padding:40px 0 0}.footer-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.35fr;gap:30px;padding-bottom:28px}.footer .brand-name{color:white}.footer .brand small{color:#b6ada8}.footer p{font-size:10px;line-height:1.9;color:#aaa19c}.footer h3{font-size:11px;color:#fff;margin:3px 0 13px}.footer-grid>div>a:not(.brand){display:block;font-size:10px;color:#b9b0ab;margin:9px 0}.footer a:hover{color:#ff8a6d}.copyright{border-top:1px solid #ffffff1b;padding:15px 0;text-align:center;font-size:9px;color:#968d88}.copyright span{color:#ddd;margin-left:8px}.floating-wa{position:fixed;right:20px;bottom:18px;z-index:105;background:#188b43;color:white;padding:12px 17px;border-radius:30px;font-size:10px;font-weight:900;box-shadow:0 7px 20px #0003}.back-top{position:fixed;right:22px;bottom:76px;z-index:104;width:38px;height:38px;border:0;border-radius:50%;background:var(--ink);color:#fff;display:none;box-shadow:var(--shadow)}.back-top.show{display:grid;place-items:center}.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:var(--ink);color:#fff;padding:11px 17px;border-radius:8px;font-size:11px;z-index:300;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+@media(max-width:1100px){.header-main{gap:14px}.head-contact{display:none}.nav-link{padding:0 8px;font-size:9px}}
 @media(max-width:850px){
-.header-main{min-height:75px;position:relative}
-.menu-toggle{display:block;cursor:pointer;z-index:120}
-.nav{display:none;position:relative;top:auto;left:auto;right:auto;width:100%;z-index:110;box-shadow:var(--shadow);max-height:75vh;overflow-y:auto;background:#fff}
-.nav.open{display:block}
-.nav-inner{display:block;padding:8px 18px}
-.nav-item{display:block}
-.nav-link{min-height:42px;width:100%;justify-content:flex-start}
-.dropdown{display:none;position:static;width:100%;box-shadow:none;border:0;border-radius:0;background:#faf8f5;padding-left:25px}
-.nav-item.open>.dropdown{display:block}
-.nav-item:hover .dropdown{display:none}
-.layout{grid-template-columns:190px minmax(0,1fr)}
-.promo-col{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,1fr)}
-.promo{min-height:160px}
-.side-sub{left:0;top:100%;width:100%;position:relative;box-shadow:none;border:0;background:#faf8f5}
-.side-item:hover .side-sub{display:none}
-.side-item:focus-within .side-sub{display:block}
-.products{grid-template-columns:repeat(2,1fr)}
-.why-grid{grid-template-columns:repeat(2,1fr)}
+ .header-main{min-height:74px;gap:12px}.menu-toggle{display:flex;flex:none;order:3}.brand{flex:1;min-width:0}.search{order:2;flex-basis:100%;max-width:none}.header-main{flex-wrap:wrap;padding:12px 0}.nav{display:none;position:fixed;top:0;right:0;bottom:0;width:min(360px,88vw);height:100dvh;overflow-y:auto;z-index:200;border:0;box-shadow:-15px 0 40px #0002;padding:78px 0 25px}.nav.open{display:block}.nav-inner{display:block;padding:8px 18px 25px}.nav-link{min-height:47px;width:100%;justify-content:flex-start;border-bottom:1px solid #f1eeea;font-size:11px;padding:0 8px}.nav-item{display:block}.nav-item>.nav-link{padding-right:12px}.dropdown{display:none;position:static;width:100%;box-shadow:none;border:0;border-radius:0;background:#faf8f5;padding:4px 0 8px 28px}.nav-item.open>.dropdown{display:block}.nav-item:hover>.dropdown{display:none}.dropdown a{padding:10px 12px}.nav-scrim{display:none;position:fixed;inset:0;background:#17131399;z-index:190}.nav-scrim.show{display:block}.service-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
-@media(max-width:620px){.container{width:min(100% - 26px,1280px)}.topbar-inner{justify-content:center;min-height:36px}.topbar strong{display:none}.top-meta{gap:10px;font-size:9px}.top-meta .hours{display:none}.header-main{padding:12px 0;flex-wrap:wrap;gap:10px}.brand{min-width:0;flex:1}.brand-name{font-size:22px}.quote-trigger{display:none}.search{order:3;flex-basis:100%;max-width:none;height:43px}.search button{padding:10px 16px}.nav{top:auto}.layout{display:flex;flex-direction:column;margin-top:12px}.sidebar{width:100%;display:grid;grid-template-columns:1fr 1fr}.sidebar-title{grid-column:1/-1}.side-link{min-height:52px;padding:7px;font-size:9px;gap:7px}.side-ico{width:29px;height:29px;font-size:14px}.main-col{width:100%}.hero{min-height:350px}.hero-content{padding:28px 21px}.hero h1{font-size:31px}.hero p{font-size:11px}.hero-stamp{display:none}.hero-foot{gap:14px}.departments{grid-template-columns:repeat(2,minmax(0,1fr))}.dept{min-height:140px;padding:11px}.section-head h2{font-size:19px}.section-head p{max-width:250px}.promo-col{width:100%;grid-template-columns:1fr}.promo{min-height:145px}.feature-band{align-items:flex-start;flex-direction:column}.popular{padding-top:32px}.products{gap:9px}.product-img{height:105px}.product-info{padding:10px}.product-info h3{font-size:11px}.product-info p{font-size:9px}.about{grid-template-columns:1fr;padding:35px 0;gap:18px}.about h2{font-size:26px}.about-visual{min-height:240px}.package-grid{grid-template-columns:1fr}.package.featured{transform:none}.portfolio-grid{grid-template-columns:1fr 1fr}.portfolio-img{height:110px}.why-grid{gap:9px}.why-card{padding:12px}.cta-inner{align-items:flex-start;flex-direction:column;padding:20px}.footer-grid{grid-template-columns:1fr 1fr;gap:22px}.floating-wa{right:11px;bottom:11px}.side-sub{grid-column:1/-1}}
-@media(max-width:380px){.departments,.products,.portfolio-grid{grid-template-columns:1fr}.side-link{font-size:8px}.top-meta{gap:7px}}
-
-.page-wrap{padding:28px 0 10px}.page-hero{border-radius:14px;padding:38px;background:linear-gradient(115deg,#282220,#4a342d);color:#fff;position:relative;overflow:hidden}.page-hero:after{content:'M';position:absolute;right:22px;bottom:-100px;font-size:300px;font-weight:900;color:#ffffff0b}.page-hero>*{position:relative;z-index:1}.page-hero h1{font:800 clamp(30px,4vw,43px)/1.12 'Playfair Display',Georgia,serif;margin:12px 0}.page-hero h1 em{color:#ff7656;font-style:normal}.page-hero p{max-width:690px;color:#e4ddda;font-size:12px;line-height:1.9}.crumb{font-size:10px;color:#ffad98;font-weight:900;letter-spacing:1px}.page-intro{padding:28px 0 12px}.page-intro h2{font:800 25px 'Playfair Display',Georgia,serif;margin:6px 0}.page-intro p{font-size:11px;color:#777;max-width:760px;line-height:1.9}.service-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;padding:12px 0 25px}.service-card{border:1px solid var(--line);border-radius:11px;padding:18px;background:#fff;transition:.2s}.service-card:hover{transform:translateY(-3px);box-shadow:var(--shadow)}.service-card .dept-icon{margin-bottom:10px}.service-card h3{font-size:13px;margin:5px 0}.service-card p{font-size:10px;color:#858187;line-height:1.8;min-height:48px}.service-card .btn{margin-top:8px}.info-panel{background:#f8f6f2;border:1px solid var(--line);padding:22px;border-radius:12px;margin:16px 0 28px}.info-panel h2{font:800 21px 'Playfair Display',Georgia,serif;margin:0 0 8px}.info-panel p{font-size:11px;color:#777;line-height:1.8}.faq-list details{border-bottom:1px solid var(--line);padding:14px 0}.faq-list summary{font-weight:800;font-size:12px;cursor:pointer}.faq-list details p{font-size:11px;color:#777;line-height:1.8}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.contact-box{border:1px solid var(--line);border-radius:12px;padding:20px}.contact-box h3{font:800 19px 'Playfair Display',Georgia,serif}.contact-box p{font-size:11px;color:#777;line-height:1.9}.contact-form{display:grid;gap:10px}.contact-form input,.contact-form textarea,.contact-form select{width:100%;padding:12px;border:1px solid var(--line);border-radius:7px;font:11px 'DM Sans',sans-serif}.contact-form textarea{min-height:110px}.portfolio-grid .portfolio-card{background:#fff}.tag-list{display:flex;flex-wrap:wrap;gap:8px;margin:15px 0}.tag-list span{background:#fff0ea;color:#df4e2d;padding:7px 10px;border-radius:20px;font-size:9px;font-weight:800}
-@media(max-width:850px){.service-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.page-hero{padding:28px 21px}.service-grid,.contact-grid{grid-template-columns:1fr}.page-hero h1{font-size:31px}}
-</style></head><body><div class="topbar"><div class="container topbar-inner"><strong><i></i> WE DESIGN · PRINT · BRAND · DEVELOP · TRAIN</strong><div class="top-meta"><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><span>📍 Kilifi, Kenya</span><span class="hours">Mon–Sat · 8AM–6PM</span><a class="wa-mini" href="https://wa.me/254740163974" rel="noopener" target="_blank">WhatsApp Us</a></div></div></div>
-<header class="header"><div class="container header-main"><a class="brand" href="index.html"><span class="brand-name">MAVINS<span>TECH</span>▰</span><small>YOUR CREATIVE TECH PARTNER</small></a><form class="search" id="searchForm"><span class="glass">⌕</span><input id="searchInput" placeholder="Search printing, T-shirts, banners, gifts, training..." type="search"/><button type="submit">Search</button></form><div class="head-contact"><small>FAST ASSISTANCE</small><b><a href="tel:+254740163974">+254 740 163 974</a></b></div><button class="quote-trigger" id="quoteOpen" type="button"><span>▣</span><span>QUOTE LIST <b id="quoteCount">0</b></span></button><button aria-expanded="false" aria-label="Toggle navigation" class="menu-toggle" id="menuToggle">☰</button></div></header>
-<nav class="nav" id="mainNav"><div class="container nav-inner">
+@media(min-width:851px){.nav{display:block!important}.nav-scrim{display:none!important}}
+@media(max-width:620px){.container{width:min(100% - 26px,1280px)}.topbar-inner{justify-content:center;min-height:36px}.topbar strong{display:none}.top-meta{gap:10px;font-size:9px}.top-meta .hours{display:none}.header-main{padding:12px 0;gap:10px}.brand-name{font-size:22px}.search{height:42px}.search button{padding:9px 14px}.page-wrap{padding-top:15px}.page-hero{padding:28px 21px}.page-hero h1{font-size:31px}.page-hero p{font-size:11px}.service-grid{grid-template-columns:1fr;gap:10px}.service-card{min-height:0;padding:16px}.news-tools{align-items:stretch}.news-search{width:100%}.filter-pills{width:100%}.cta-inner{align-items:flex-start;flex-direction:column;padding:20px}.footer-grid{grid-template-columns:1fr 1fr;gap:22px}.floating-wa{right:11px;bottom:11px}.back-top{right:14px;bottom:66px}}
+@media(max-width:380px){.top-meta{gap:7px}.brand-name{font-size:20px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+.article-image{color:#777}.article-image:not([src]){display:none}
+</style>
+</head>
+<body>
+<div class="topbar"><div class="container topbar-inner"><strong><i></i> WE DESIGN · PRINT · BRAND · DEVELOP · TRAIN</strong><div class="top-meta"><a href="about.html">About</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a><span>📍 Mtondia Sokoni, Kilifi</span><span class="hours">Mon–Sat · 8AM–6PM</span><a class="wa-mini" href="https://wa.me/254740163974" target="_blank" rel="noopener">WhatsApp Us</a></div></div></div>
+<header class="header"><div class="container header-main">
+<a class="brand" href="index.html"><span class="brand-name">MAVINS<span>TECH</span>▰</span><small>YOUR CREATIVE TECH PARTNER</small></a>
+<form class="search" id="searchForm" role="search"><span class="glass">⌕</span><input id="searchInput" type="search" placeholder="Search printing, T-shirts, banners, gifts, training..." aria-label="Search this website"><button type="submit">Search</button></form>
+<div class="head-contact"><small>FAST ASSISTANCE</small><b><a href="tel:+254740163974">+254 740 163 974</a></b></div>
+<button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mainNav"><span id="menuIcon" aria-hidden="true">☰</span></button>
+</div></header>
+<div class="nav-scrim" id="navScrim" aria-hidden="true"></div>
+<nav class="nav" id="mainNav" aria-label="Main navigation"><div class="container nav-inner">
 <a class="nav-link" href="index.html"><span class="nav-icon">⌂</span> HOME</a>
 <div class="nav-item"><a class="nav-link" href="print-stationery.html"><span class="nav-icon">▣</span> PRINT &amp; STATIONERY <span class="chev">⌄</span></a><div class="dropdown"><a href="print-stationery.html#business-stationery">Business Stationery</a><a href="print-stationery.html#books-booklets">Books &amp; Booklets</a><a href="print-stationery.html#calendars-diaries">Calendars &amp; Diaries</a><a href="print-stationery.html#id-cards-certificates">ID Cards &amp; Certificates</a><a class="all-link" href="print-stationery.html">VIEW ALL PRINT &amp; STATIONERY →</a></div></div>
 <div class="nav-item"><a class="nav-link" href="branding.html"><span class="nav-icon">✧</span> BRANDING <span class="chev">⌄</span></a><div class="dropdown"><a href="branding.html#logo-brand-identity">Logo &amp; Brand Identity</a><a href="branding.html#stickers-product-labels">Stickers &amp; Product Labels</a><a href="branding.html#banners-signage">Banners &amp; Signage</a><a href="branding.html#shop-office-branding">Shop &amp; Office Branding</a></div></div>
@@ -333,24 +49,45 @@ height:
 <div class="nav-item"><a class="nav-link" href="gifts.html"><span class="nav-icon">♙</span> GIFT SHOP <span class="chev">⌄</span></a><div class="dropdown"><a href="gifts.html#branded-mugs">Branded Mugs</a><a href="gifts.html#water-bottles-flasks">Water Bottles &amp; Flasks</a><a href="gifts.html#corporate-gifts">Corporate Gifts</a></div></div>
 <div class="nav-item"><a class="nav-link" href="web-tech.html"><span class="nav-icon">⌘</span> WEB &amp; TECH <span class="chev">⌄</span></a><div class="dropdown"><a href="web-tech.html#website-design">Website Design</a><a href="web-tech.html#web-applications">Web Applications</a><a href="web-tech.html#it-support-digital-systems">IT Support &amp; Digital Systems</a></div></div>
 <div class="nav-item"><a class="nav-link" href="training.html"><span class="nav-icon">⚡</span> TRAINING <span class="chev">⌄</span></a><div class="dropdown"><a href="training.html#computer-packages">Computer Packages</a><a href="training.html#graphic-design-training">Graphic Design</a><a href="training.html#coding-web-basics">Coding &amp; Web Basics</a><a href="training.html#digital-literacy">Digital Literacy</a></div></div>
-<a class="nav-link" href="portfolio.html">PORTFOLIO</a><a class="nav-link" href="contact.html">CONTACT</a>
-</div></nav><main class="container page-wrap"><section class="page-hero"><span class="crumb">MAVINSTECH SOLUTION · KILIFI, KENYA / FAQ</span><h1>Helpful Answers Before You Order</h1><p>Find quick answers about our services, quotations, artwork, production and how to get started with Mavinstech Solution.</p><div class="hero-buttons"><a class="btn btn-primary" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20would%20like%20to%20enquire%20about%20Frequently%20Asked%20Questions.">Enquire on WhatsApp →</a><a class="btn btn-outline" href="contact.html">Contact Us</a></div></section><section class="page-intro"><span class="eyebrow dark">NEED HELP?</span><h2>Frequently asked questions</h2><p>Here are answers to common questions. If you need more details, send us a message.</p></section><div class="faq-list"><details><summary>How do I request a quotation?</summary><p>You can add services to the quote list and send them through WhatsApp, or contact us directly with your requirements.</p></details><details><summary>Do I need to provide my own design?</summary><p>No. We can help with design and artwork preparation. If you already have artwork, you can share it for review.</p></details><details><summary>What information should I provide when ordering?</summary><p>Share the product or service, quantity, size, preferred colours, deadline and any artwork or reference images.</p></details><details><summary>Do you require a deposit?</summary><p>A deposit may be required before production begins. The amount depends on the project and will be confirmed in your quotation.</p></details><details><summary>Where are you located?</summary><p>Mavinstech Solution is based in Kilifi, Kenya. Contact us to confirm collection or project arrangements.</p></details><details><summary>How do I contact you?</summary><p>Call or WhatsApp 0740 163 974, or email mavinstechsolution@gmail.com.</p></details></div></main><section class="cta"><div class="container cta-inner"><div><span class="eyebrow dark">LET'S WORK TOGETHER</span><h2>Have A Project In Mind?</h2><p>Let's turn your ideas into something remarkable. Contact Mavinstech Solution today.</p></div><a class="btn btn-primary" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20have%20a%20project%20I%20would%20like%20to%20discuss.">Talk to Us on WhatsApp →</a></div></section>
-<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="index.html"><span class="brand-name">MAVINS<span>TECH</span>▰</span><small>YOUR CREATIVE TECH PARTNER</small></a><p>Where creativity meets technology. We design, print, brand, develop and train.</p></div><div><h3>Departments</h3><a href="print-stationery.html">Print &amp; Stationery</a><a href="branding.html">Branding &amp; Signage</a><a href="garment-printing.html">Garment Printing</a><a href="gifts.html">Gift Shop</a><a href="web-tech.html">Web &amp; Technology</a><a href="training.html">Tech Training</a></div><div><h3>Company</h3><a href="about.html">About Us</a><a href="portfolio.html">Portfolio</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div><div><h3>Talk to Us</h3><p>Kilifi, Kenya<br/>Call/WhatsApp: <a href="tel:+254740163974">0740 163 974</a><br/><a href="mailto:mavinstechsolution@gmail.com">mavinstechsolution@gmail.com</a></p><a href="https://wa.me/254740163974">WhatsApp Us →</a></div></div><div class="container copyright">© <span id="year"></span> Mavinstech Solution. All rights reserved. <span>Your Creative Tech Partner.</span></div></footer>
-<a class="floating-wa" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20need%20assistance." rel="noopener" target="_blank">☎ WhatsApp Us</a><div aria-live="polite" class="toast" id="toast" role="status"></div>
-<div aria-labelledby="quoteTitle" aria-modal="true" class="modal-backdrop" id="quoteModal" role="dialog"><div class="quote-modal"><div class="modal-head"><h2 id="quoteTitle">Your Quote List</h2><button aria-label="Close" class="close-modal" id="quoteClose">×</button></div><p style="font-size:10px;color:#888">Add services you're interested in, then send your request through WhatsApp.</p><ul class="quote-items" id="quoteItems"></ul><div class="modal-actions"><button class="btn btn-primary" id="sendQuote">Send Quote Request →</button><button class="btn" id="clearQuote" style="background:#f2efeb">Clear list</button></div></div></div><script>
-const KEY='mavinstechQuoteItems';const readItems=()=>{try{return JSON.parse(localStorage.getItem(KEY)||'[]')}catch(e){return []}};const saveItems=a=>localStorage.setItem(KEY,JSON.stringify(a));
-const toast=m=>{const el=document.getElementById('toast');if(!el)return;el.textContent=m;el.classList.add('show');clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>el.classList.remove('show'),2300)};
-function refreshQuote(){const count=document.getElementById('quoteCount'),list=document.getElementById('quoteItems');const items=readItems();if(count)count.textContent=items.length;if(!list)return;list.innerHTML='';if(!items.length){list.innerHTML='<li class="empty">Your quote list is empty. Add a service to get started.</li>';return}items.forEach((name,i)=>{const li=document.createElement('li'),span=document.createElement('span'),b=document.createElement('button');span.textContent=name;b.className='remove-item';b.textContent='Remove';b.onclick=()=>{let a=readItems();a.splice(i,1);saveItems(a);refreshQuote()};li.append(span,b);list.append(li)})}
-function addQuote(n){let a=readItems();if(a.includes(n)){toast('This item is already in your quote list.');return}a.push(n);saveItems(a);refreshQuote();toast(n+' added to your quote list.')}
-document.addEventListener('DOMContentLoaded',()=>{const year=document.getElementById('year');if(year)year.textContent=new Date().getFullYear();refreshQuote();document.querySelectorAll('.add-btn').forEach(b=>b.addEventListener('click',()=>addQuote(b.dataset.item||b.closest('.service-card')?.querySelector('h3')?.textContent||'Service enquiry')));
-const modal=document.getElementById('quoteModal'),open=()=>{refreshQuote();modal?.classList.add('open')},close=()=>modal?.classList.remove('open');document.getElementById('quoteOpen')?.addEventListener('click',open);document.getElementById('quoteClose')?.addEventListener('click',close);modal?.addEventListener('click',e=>{if(e.target===modal)close()});document.getElementById('clearQuote')?.addEventListener('click',()=>{saveItems([]);refreshQuote();toast('Quote list cleared.')});document.getElementById('sendQuote')?.addEventListener('click',()=>{const a=readItems();if(!a.length){toast('Add at least one item first.');return}const msg='Hello Mavinstech Solution, I would like a quotation for:
-'+a.map((x,i)=>(i+1)+'. '+x).join('
-');window.open('https://wa.me/254740163974?text='+encodeURIComponent(msg),'_blank','noopener')});
-const toggle=document.getElementById('menuToggle'),nav=document.getElementById('mainNav');toggle?.addEventListener('click',()=>{const on=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(on));toggle.textContent=on?'✕':'☰'});nav?.querySelectorAll('.nav-item > .nav-link').forEach(a=>a.addEventListener('click',e=>{if(matchMedia('(max-width:850px)').matches){const item=a.parentElement;if(!item.classList.contains('open')){e.preventDefault();nav.querySelectorAll('.nav-item.open').forEach(x=>x.classList.remove('open'));item.classList.add('open')}}}));
-const form=document.getElementById('searchForm'),input=document.getElementById('searchInput');form?.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim().toLowerCase();if(!q)return;const target=[...document.querySelectorAll('.service-card,.product,.dept,.portfolio-card')];let found=0;target.forEach(el=>{const ok=el.textContent.toLowerCase().includes(q);el.hidden=!ok;if(ok)found++});let msg=document.getElementById('searchMessage');if(msg){msg.hidden=found>0;msg.textContent=found?'':'No results found. Try another keyword.'}document.querySelector('.page-wrap,.popular,.portfolio')?.scrollIntoView({behavior:'smooth'})});input?.addEventListener('input',()=>{if(!input.value.trim())document.querySelectorAll('.service-card,.product,.dept,.portfolio-card').forEach(x=>x.hidden=false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){close();nav?.classList.remove('open');toggle?.setAttribute('aria-expanded','false')}});
-const contact=document.getElementById('contactForm');contact?.addEventListener('submit',e=>{e.preventDefault();const d=new FormData(contact);const msg=`Hello Mavinstech Solution.
-Name: ${d.get('name')}
-Phone: ${d.get('phone')}
-Service: ${d.get('service')}
-Message: ${d.get('message')}`;window.open('https://wa.me/254740163974?text='+encodeURIComponent(msg),'_blank','noopener')});});
-</script></body></html>
+<a class="nav-link" href="portfolio.html">PORTFOLIO</a><a class="nav-link" href="news.html" aria-current="page">NEWS</a><a class="nav-link" href="contact.html">CONTACT</a>
+</div></nav>
+<main class="container page-wrap">
+<section class="page-hero"><span class="crumb">MAVINSTECH SOLUTION · KILIFI, KENYA / NEWS &amp; UPDATES</span><h1>Ideas, Updates &amp; <em>Creative Inspiration</em></h1><p>Explore practical insights on printing, branding, digital tools and technology training. Discover helpful project-planning tips and updates from Mavinstech Solution.</p><div class="hero-buttons"><a class="btn btn-primary" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20would%20like%20to%20know%20more%20about%20your%20services." target="_blank" rel="noopener">Talk to Our Team →</a><a class="btn btn-outline" href="portfolio.html">View Portfolio</a></div></section>
+<section class="page-intro"><span class="eyebrow dark">FROM THE MAVINSTECH TEAM</span><h2>Helpful ideas for your next project</h2><p>Use these quick guides to plan your print, branding and technology projects. Filter by topic or search for a subject that interests you.</p></section>
+<div class="news-tools"><div class="filter-pills" role="group" aria-label="Filter news topics"><button class="active" type="button" data-filter="all" aria-pressed="true">All topics</button><button type="button" data-filter="branding" aria-pressed="false">Branding</button><button type="button" data-filter="printing" aria-pressed="false">Printing</button><button type="button" data-filter="apparel" aria-pressed="false">Apparel &amp; gifts</button><button type="button" data-filter="digital" aria-pressed="false">Digital &amp; training</button></div><input class="news-search" id="newsSearch" type="search" placeholder="Search articles and tips..." aria-label="Search news articles"></div>
+<div class="service-grid" id="newsGrid">
+<article class="service-card searchable" data-category="branding"><img class="article-image" src="https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Creative branding and graphic design workspace" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">✦</span><span class="card-category">BRANDING</span></div><h3>Plan Your Business Branding</h3><p>A consistent logo, colour palette, signage and branded materials help customers recognise and remember your business. Start with the essentials and keep your message clear.</p><a class="btn btn-primary" href="branding.html">Explore branding →</a><span class="read-time">4 min read · Business tips</span></div></article>
+<article class="service-card searchable" data-category="printing"><img class="article-image" src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Professional printing materials and printed designs" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">▣</span><span class="card-category">PRINTING</span></div><h3>Choose the Right Print Materials</h3><p>Business cards, flyers, posters, receipt books and labels each serve a different purpose. Think about where the item will be used, the quantity and the finish you want.</p><a class="btn btn-primary" href="print-stationery.html">Explore printing →</a><span class="read-time">5 min read · Print guide</span></div></article>
+<article class="service-card searchable" data-category="apparel"><img class="article-image" src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Folded branded casual T-shirts" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">♧</span><span class="card-category">APPAREL</span></div><h3>Make Your Team Look Professional</h3><p>Branded T-shirts, polo shirts, hoodies and uniforms can build team identity at work, school events and community activities. Choose comfortable garments and readable artwork.</p><a class="btn btn-primary" href="garment-printing.html">Explore garment printing →</a><span class="read-time">4 min read · Team identity</span></div></article>
+<article class="service-card searchable" data-category="apparel"><img class="article-image" src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Personalised gift mug on a table" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">♙</span><span class="card-category">GIFTS</span></div><h3>Personalised Gifts That Tell a Story</h3><p>Custom mugs, water bottles and corporate gifts are useful ways to celebrate people, promote an organisation or mark a special occasion.</p><a class="btn btn-primary" href="gifts.html">Explore gift shop →</a><span class="read-time">3 min read · Gift ideas</span></div></article>
+<article class="service-card searchable" data-category="digital"><img class="article-image" src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Web developer working at a computer" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">⌘</span><span class="card-category">WEB &amp; DIGITAL</span></div><h3>Build Your Digital Presence</h3><p>A clear, mobile-friendly website helps people learn about your services, view your work and contact you. Keep your contact details and service information up to date.</p><a class="btn btn-primary" href="web-tech.html">Explore web &amp; tech →</a><span class="read-time">5 min read · Digital growth</span></div></article>
+<article class="service-card searchable" data-category="digital"><img class="article-image" src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Technology training and classroom learning" loading="lazy" decoding="async"><div class="article-content"><div class="card-top"><span class="dept-icon">⚡</span><span class="card-category">TRAINING</span></div><h3>Keep Learning with Practical Technology</h3><p>Digital literacy, graphic design, coding basics and robotics can help learners build confidence through hands-on practice. Training can be tailored for individuals and groups.</p><a class="btn btn-primary" href="training.html">Explore training →</a><span class="read-time">4 min read · Skills development</span></div></article>
+</div>
+<div class="empty-state" id="emptyState">No matching articles found. Try another search term or topic.</div>
+<section class="info-panel"><h2>Have a question or a project in mind?</h2><p>We would be happy to help you plan your next design, print, branding or technology project.</p><a class="btn btn-primary" href="contact.html">Contact Mavinstech →</a></section>
+</main>
+<section class="cta"><div class="container cta-inner"><div><span class="eyebrow dark">LET'S WORK TOGETHER</span><h2>Have A Project In Mind?</h2><p>Let's turn your ideas into something remarkable. Contact Mavinstech Solution today.</p></div><a class="btn btn-primary" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20have%20a%20project%20I%20would%20like%20to%20discuss." target="_blank" rel="noopener">Talk to Us on WhatsApp →</a></div></section>
+<footer class="footer"><div class="container footer-grid"><div><a class="brand" href="index.html"><span class="brand-name">MAVINS<span>TECH</span>▰</span><small>YOUR CREATIVE TECH PARTNER</small></a><p>Where creativity meets technology. I design, print, brand, develop and provide practical technology training.</p></div><div><h3>Departments</h3><a href="print-stationery.html">Print &amp; Stationery</a><a href="branding.html">Branding &amp; Signage</a><a href="garment-printing.html">Garment Printing</a><a href="gifts.html">Gift Shop</a><a href="web-tech.html">Web &amp; Technology</a><a href="training.html">Tech Training</a></div><div><h3>Company</h3><a href="about.html">About Us</a><a href="portfolio.html">Portfolio</a><a href="news.html">News &amp; Updates</a><a href="faq.html">FAQ</a><a href="contact.html">Contact</a></div><div><h3>Talk to Us</h3><p>Mtondia Sokoni, Opposite South Gate School, Kilifi, Kenya<br>Call/WhatsApp: <a href="tel:+254740163974">0740 163 974</a><br><a href="mailto:mavinstechsolution@gmail.com">mavinstechsolution@gmail.com</a></p><a href="https://wa.me/254740163974" target="_blank" rel="noopener">WhatsApp Us →</a></div></div><div class="container copyright">© <span id="year"></span> Mavinstech Solution. All rights reserved. <span>Your Creative Tech Partner.</span></div></footer>
+<a class="floating-wa" href="https://wa.me/254740163974?text=Hello%20Mavinstech%2C%20I%20need%20assistance." target="_blank" rel="noopener">☎ WhatsApp Us</a><button class="back-top" id="backTop" type="button" aria-label="Back to top">↑</button><div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script>
+(() => {
+ const nav=document.getElementById('mainNav'),toggle=document.getElementById('menuToggle'),icon=document.getElementById('menuIcon'),scrim=document.getElementById('navScrim');
+ const mobile=()=>window.matchMedia('(max-width:850px)').matches;
+ function setMenu(open){if(!nav||!toggle)return;const state=Boolean(open)&&mobile();nav.classList.toggle('open',state);scrim?.classList.toggle('show',state);document.body.classList.toggle('menu-open',state);toggle.setAttribute('aria-expanded',String(state));toggle.setAttribute('aria-label',state?'Close navigation menu':'Open navigation menu');if(icon)icon.textContent=state?'✕':'☰'}
+ toggle?.addEventListener('click',()=>setMenu(!nav.classList.contains('open')));
+ scrim?.addEventListener('click',()=>setMenu(false));
+ nav?.querySelectorAll('.nav-item > .nav-link').forEach(link=>link.addEventListener('click',event=>{if(!mobile())return;const item=link.parentElement;if(!item.classList.contains('open')){event.preventDefault();nav.querySelectorAll('.nav-item.open').forEach(other=>{if(other!==item)other.classList.remove('open')});item.classList.add('open')}else{setMenu(false)}}));
+ nav?.querySelectorAll('a:not(.nav-item > .nav-link)').forEach(link=>link.addEventListener('click',()=>setMenu(false)));
+ document.addEventListener('keydown',event=>{if(event.key==='Escape'){setMenu(false);nav?.querySelectorAll('.nav-item.open').forEach(item=>item.classList.remove('open'))}});
+ window.addEventListener('resize',()=>{if(!mobile())setMenu(false)});
+ document.getElementById('year').textContent=new Date().getFullYear();
+ const search=document.getElementById('newsSearch'),cards=[...document.querySelectorAll('.service-card')],buttons=[...document.querySelectorAll('[data-filter]')],empty=document.getElementById('emptyState');let category='all';
+ function filter(){const term=(search?.value||'').trim().toLowerCase();let visible=0;cards.forEach(card=>{const matchCategory=category==='all'||card.dataset.category===category;const matchText=!term||card.textContent.toLowerCase().includes(term);const show=matchCategory&&matchText;card.hidden=!show;if(show)visible++});empty.style.display=visible?'none':'block'}
+ buttons.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.filter;buttons.forEach(b=>{const active=b===button;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});filter()}));
+ search?.addEventListener('input',filter);
+ document.getElementById('searchForm')?.addEventListener('submit',event=>{event.preventDefault();const term=document.getElementById('searchInput').value.trim();search.value=term;category='all';buttons.forEach(b=>{const active=b.dataset.filter==='all';b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active))});filter();document.querySelector('.news-tools').scrollIntoView({behavior:'smooth',block:'center'})});
+ const back=document.getElementById('backTop');window.addEventListener('scroll',()=>back.classList.toggle('show',window.scrollY>450),{passive:true});back.addEventListener('click',()=>window.scrollTo({top:0,behavior:'smooth'}));
+})();
+</script>
+</body>
+</html>
